@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-30T16:53:48.490482+00:00",
+  "updatedAt": "2026-12-01T23:51:20.219133+00:00",
   "source": "Price4 UK price comparison + Richer Sounds direct fallback",
   "models": {
     "43A6STUK": {
@@ -8,7 +8,7 @@
         "retailer": "eBay - Currys Clearance",
         "price": 239.55
       },
-      "retailerCount": 16,
+      "retailerCount": 15,
       "prices": {
         "eBay - Currys Clearance": 239.55,
         "Amazon.co.uk": 249.0,
@@ -22,12 +22,11 @@
         "Marks Electrical": 249.0,
         "OnBuy": 249.0,
         "PRC Direct": 249.0,
-        "Richer Sounds": 249.0,
         "Smiths TV": 249.0,
         "Electrical Discount UK": 269.0,
         "eBay - Buy It Direct Discounts": 278.97
       },
-      "price4Updated": "30 November 2026 14:14 GMT",
+      "price4Updated": "01 December 2026 15:04 GMT",
       "price4ModelNumber": null,
       "sourceUrl": "https://www.price4.co.uk/hisense-43a6stuk-61211.aspx",
       "price4Url": "https://www.price4.co.uk/hisense-43a6stuk-61211.aspx",
@@ -40,25 +39,24 @@
         "retailer": "Amazon.co.uk",
         "price": 269.0
       },
-      "retailerCount": 15,
+      "retailerCount": 14,
       "prices": {
         "Amazon.co.uk": 269.0,
         "Amazon.co.uk Marketplace": 269.0,
         "Crampton and Moore": 269.0,
         "Hughes": 269.0,
-        "Richer Sounds": 269.0,
         "Currys": 269.8,
         "Appliances Direct": 284.0,
         "Argos": 284.0,
         "eBay - Crampton and Moore": 284.0,
-        "Smiths TV": 289.0,
+        "Marks Electrical": 284.0,
+        "Smiths TV": 284.0,
         "Electrical Discount UK": 299.0,
-        "Marks Electrical": 299.0,
         "eBay - Buy It Direct Discounts": 318.97,
         "PRC Direct": 319.0,
         "OnBuy": 399.3
       },
-      "price4Updated": "30 November 2026 15:59 GMT",
+      "price4Updated": "01 December 2026 16:01 GMT",
       "price4ModelNumber": "50A6STUK",
       "sourceUrl": "https://www.price4.co.uk/hisense-50a6stuk-61210.aspx",
       "price4Url": "https://www.price4.co.uk/hisense-50a6stuk-61210.aspx",
@@ -88,7 +86,7 @@
         "eBay - Buy It Direct Discounts": 357.97,
         "OnBuy": 402.82
       },
-      "price4Updated": "30 November 2026 08:53 GMT",
+      "price4Updated": "01 December 2026 21:18 GMT",
       "price4ModelNumber": null,
       "sourceUrl": "https://www.price4.co.uk/hisense-55a6stuk-61001.aspx",
       "price4Url": "https://www.price4.co.uk/hisense-55a6stuk-61001.aspx",
@@ -117,7 +115,7 @@
         "eBay - Buy It Direct Discounts": 480.97,
         "OnBuy": 657.03
       },
-      "price4Updated": "30 November 2026 08:53 GMT",
+      "price4Updated": "01 December 2026 21:17 GMT",
       "price4ModelNumber": null,
       "sourceUrl": "https://www.price4.co.uk/hisense-65a6stuk-60979.aspx",
       "price4Url": "https://www.price4.co.uk/hisense-65a6stuk-60979.aspx",
@@ -147,7 +145,7 @@
         "Amazon.co.uk": 338.17,
         "eBay - Buy It Direct Discounts": 368.97
       },
-      "price4Updated": "30 November 2026 12:21 GMT",
+      "price4Updated": "01 December 2026 12:27 GMT",
       "price4ModelNumber": null,
       "sourceUrl": "https://www.price4.co.uk/hisense-43q7stuk-61206.aspx",
       "price4Url": "https://www.price4.co.uk/hisense-43q7stuk-61206.aspx",
@@ -175,7 +173,7 @@
         "Electrical Discount UK": 369.0,
         "eBay - Buy It Direct Discounts": 390.97
       },
-      "price4Updated": "30 November 2026 08:53 GMT",
+      "price4Updated": "01 December 2026 21:17 GMT",
       "price4ModelNumber": null,
       "sourceUrl": "https://www.price4.co.uk/hisense-50q7stuk-60995.aspx",
       "price4Url": "https://www.price4.co.uk/hisense-50q7stuk-60995.aspx",
@@ -205,7 +203,7 @@
         "Smiths TV": 399.0,
         "eBay - Buy It Direct Discounts": 446.97
       },
-      "price4Updated": "30 November 2026 12:19 GMT",
+      "price4Updated": "01 December 2026 12:26 GMT",
       "price4ModelNumber": null,
       "sourceUrl": "https://www.price4.co.uk/hisense-55q7stuk-60994.aspx",
       "price4Url": "https://www.price4.co.uk/hisense-55q7stuk-60994.aspx",
@@ -225,16 +223,16 @@
         "Crampton and Moore": 549.0,
         "Currys": 549.0,
         "eBay - Crampton and Moore": 549.0,
-        "Electrical Discount UK": 549.0,
         "Hughes": 549.0,
         "Marks Electrical": 549.0,
         "PRC Direct": 549.0,
         "Richer Sounds": 549.0,
         "Smiths TV": 549.0,
+        "Electrical Discount UK": 599.0,
         "eBay - Buy It Direct Discounts": 614.97,
         "Peter Tyson": 699.0
       },
-      "price4Updated": "30 November 2026 12:17 GMT",
+      "price4Updated": "01 December 2026 12:24 GMT",
       "price4ModelNumber": null,
       "sourceUrl": "https://www.price4.co.uk/hisense-65q7stuk-60996.aspx",
       "price4Url": "https://www.price4.co.uk/hisense-65q7stuk-60996.aspx",
@@ -260,7 +258,7 @@
         "Smiths TV": 749.0,
         "Peter Tyson": 1099.0
       },
-      "price4Updated": "30 November 2026 12:45 GMT",
+      "price4Updated": "01 December 2026 12:51 GMT",
       "price4ModelNumber": null,
       "sourceUrl": "https://www.price4.co.uk/hisense-75q7stuk-61417.aspx",
       "price4Url": "https://www.price4.co.uk/hisense-75q7stuk-61417.aspx",
@@ -286,7 +284,7 @@
         "PRC Direct": 1199.0,
         "Peter Tyson": 1599.0
       },
-      "price4Updated": "30 November 2026 05:26 GMT",
+      "price4Updated": "01 December 2026 17:35 GMT",
       "price4ModelNumber": null,
       "sourceUrl": "https://www.price4.co.uk/hisense-85q7stuk-60997.aspx",
       "price4Url": "https://www.price4.co.uk/hisense-85q7stuk-60997.aspx",
@@ -320,11 +318,10 @@
         "retailer": "Currys",
         "price": 449.0
       },
-      "retailerCount": 5,
+      "retailerCount": 4,
       "prices": {
         "Currys": 449.0,
         "Hughes": 449.0,
-        "John Lewis": 449.0,
         "Marks Electrical": 449.0,
         "Richer Sounds": 449.0
       },
@@ -359,12 +356,11 @@
     "65E7STUK PRO": {
       "status": "ok",
       "bestPrice": {
-        "retailer": "Currys",
+        "retailer": "Hughes",
         "price": 699.0
       },
-      "retailerCount": 5,
+      "retailerCount": 4,
       "prices": {
-        "Currys": 699.0,
         "Hughes": 699.0,
         "John Lewis": 699.0,
         "Marks Electrical": 699.0,
@@ -447,7 +443,7 @@
         "Currys": 649.0,
         "PRC Direct": 699.0
       },
-      "price4Updated": "30 November 2026 05:25 GMT",
+      "price4Updated": "01 December 2026 17:34 GMT",
       "price4ModelNumber": null,
       "sourceUrl": "https://www.price4.co.uk/hisense-50u7stuk-60988.aspx",
       "price4Url": "https://www.price4.co.uk/hisense-50u7stuk-60988.aspx",
@@ -475,7 +471,7 @@
         "Spatial": 799.0,
         "Peter Tyson": 1299.0
       },
-      "price4Updated": "30 November 2026 05:25 GMT",
+      "price4Updated": "01 December 2026 17:34 GMT",
       "price4ModelNumber": null,
       "sourceUrl": "https://www.price4.co.uk/hisense-55u7stuk-60989.aspx",
       "price4Url": "https://www.price4.co.uk/hisense-55u7stuk-60989.aspx",
@@ -506,7 +502,7 @@
         "Spatial": 999.0,
         "very.co.uk": 999.0
       },
-      "price4Updated": "30 November 2026 05:25 GMT",
+      "price4Updated": "01 December 2026 17:35 GMT",
       "price4ModelNumber": null,
       "sourceUrl": "https://www.price4.co.uk/hisense-65u7stuk-60990.aspx",
       "price4Url": "https://www.price4.co.uk/hisense-65u7stuk-60990.aspx",
@@ -535,7 +531,7 @@
         "Amazon.co.uk": 1649.0,
         "Amazon.co.uk Marketplace": 1649.0
       },
-      "price4Updated": "30 November 2026 05:25 GMT",
+      "price4Updated": "01 December 2026 17:35 GMT",
       "price4ModelNumber": null,
       "sourceUrl": "https://www.price4.co.uk/hisense-75u7stuk-60991.aspx",
       "price4Url": "https://www.price4.co.uk/hisense-75u7stuk-60991.aspx",
@@ -564,7 +560,7 @@
         "PRC Direct": 1999.0,
         "Peter Tyson": 2499.0
       },
-      "price4Updated": "30 November 2026 05:25 GMT",
+      "price4Updated": "01 December 2026 17:35 GMT",
       "price4ModelNumber": null,
       "sourceUrl": "https://www.price4.co.uk/hisense-85u7stuk-60992.aspx",
       "price4Url": "https://www.price4.co.uk/hisense-85u7stuk-60992.aspx",
@@ -577,13 +573,12 @@
         "retailer": "Currys",
         "price": 1999.0
       },
-      "retailerCount": 13,
+      "retailerCount": 12,
       "prices": {
         "Currys": 1999.0,
         "Electrical Discount UK": 1999.0,
         "Hughes": 1999.0,
         "Marks Electrical": 1999.0,
-        "Richer Sounds": 1999.0,
         "Smiths TV": 1999.0,
         "Spatial": 1999.0,
         "PRC Direct": 2499.0,
@@ -593,7 +588,7 @@
         "Amazon.co.uk Marketplace": 2809.1,
         "Peter Tyson": 4799.0
       },
-      "price4Updated": "30 November 2026 05:25 GMT",
+      "price4Updated": "01 December 2026 17:35 GMT",
       "price4ModelNumber": null,
       "sourceUrl": "https://www.price4.co.uk/hisense-100u7stuk-60993.aspx",
       "price4Url": "https://www.price4.co.uk/hisense-100u7stuk-60993.aspx",
@@ -629,12 +624,11 @@
         "retailer": "Argos",
         "price": 949.0
       },
-      "retailerCount": 6,
+      "retailerCount": 5,
       "prices": {
         "Argos": 949.0,
         "Currys": 949.0,
         "Hughes": 949.0,
-        "John Lewis": 949.0,
         "Marks Electrical": 949.0,
         "Richer Sounds": 949.0
       },
@@ -714,7 +708,7 @@
         "PRC Direct": 999.0,
         "Spatial": 999.0
       },
-      "price4Updated": "30 November 2026 12:46 GMT",
+      "price4Updated": "01 December 2026 12:52 GMT",
       "price4ModelNumber": null,
       "sourceUrl": "https://www.price4.co.uk/hisense-55ur8stuk-61418.aspx",
       "price4Url": "https://www.price4.co.uk/hisense-55ur8stuk-61418.aspx",
@@ -725,12 +719,12 @@
       "status": "ok",
       "bestPrice": {
         "retailer": "Amazon.co.uk",
-        "price": 1169.1
+        "price": 1230.0
       },
       "retailerCount": 12,
       "prices": {
-        "Amazon.co.uk": 1169.1,
-        "Amazon.co.uk Marketplace": 1169.1,
+        "Amazon.co.uk": 1230.0,
+        "Amazon.co.uk Marketplace": 1230.0,
         "Currys": 1299.0,
         "Electrical Discount UK": 1299.0,
         "Hughes": 1299.0,
@@ -742,7 +736,7 @@
         "PRC Direct": 1699.0,
         "Peter Tyson": 1999.0
       },
-      "price4Updated": "30 November 2026 05:26 GMT",
+      "price4Updated": "01 December 2026 17:36 GMT",
       "price4ModelNumber": null,
       "sourceUrl": "https://www.price4.co.uk/hisense-65ur8stuk-61000.aspx",
       "price4Url": "https://www.price4.co.uk/hisense-65ur8stuk-61000.aspx",
@@ -769,7 +763,7 @@
         "PRC Direct": 2299.0,
         "Peter Tyson": 2799.0
       },
-      "price4Updated": "30 November 2026 05:26 GMT",
+      "price4Updated": "01 December 2026 17:36 GMT",
       "price4ModelNumber": null,
       "sourceUrl": "https://www.price4.co.uk/hisense-75ur8stuk-60999.aspx",
       "price4Url": "https://www.price4.co.uk/hisense-75ur8stuk-60999.aspx",
@@ -780,12 +774,12 @@
       "status": "ok",
       "bestPrice": {
         "retailer": "Amazon.co.uk",
-        "price": 2249.1
+        "price": 2250.0
       },
       "retailerCount": 11,
       "prices": {
-        "Amazon.co.uk": 2249.1,
-        "Amazon.co.uk Marketplace": 2249.1,
+        "Amazon.co.uk": 2250.0,
+        "Amazon.co.uk Marketplace": 2250.0,
         "Currys": 2499.0,
         "Electrical Discount UK": 2499.0,
         "Hughes": 2499.0,
@@ -796,7 +790,7 @@
         "PRC Direct": 2999.0,
         "Peter Tyson": 3499.0
       },
-      "price4Updated": "30 November 2026 05:26 GMT",
+      "price4Updated": "01 December 2026 17:36 GMT",
       "price4ModelNumber": null,
       "sourceUrl": "https://www.price4.co.uk/hisense-85ur8stuk-60998.aspx",
       "price4Url": "https://www.price4.co.uk/hisense-85ur8stuk-60998.aspx",
@@ -822,7 +816,7 @@
         "PRC Direct": 5999.0,
         "Peter Tyson": 7999.0
       },
-      "price4Updated": "30 November 2026 05:24 GMT",
+      "price4Updated": "01 December 2026 17:33 GMT",
       "price4ModelNumber": null,
       "sourceUrl": "https://www.price4.co.uk/hisense-100ur8stuk-60933.aspx",
       "price4Url": "https://www.price4.co.uk/hisense-100ur8stuk-60933.aspx",
