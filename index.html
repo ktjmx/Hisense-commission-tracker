@@ -549,8 +549,8 @@ button.secondary{border:1px solid #35585c;border-radius:12px;background:#102b2e;
 
   <div class="card">
     <div class="section-title">Current offers</div>
-    <div class="offer"><b>◫ 50% off selected soundbars</b><span class="muted">Buy a selected soundbar with <strong>any Hisense TV</strong> — all Hisense TV models qualify.</span></div>
-    <div class="offer"><b>🚚 Free delivery</b><span class="muted">Free delivery on all Hisense TVs 50 inches and above.</span></div>
+    <div class="offer"><b>Current Currys promotions</b><span class="muted">Search for a TV model below to see only the offers listed on the latest deal sheet, including any model-specific Perks discounts, free delivery or installation.</span></div>
+    <div class="offer"><b>UR9 promotion</b><span class="muted">A free Nintendo Switch 2 is included with every UR9 model.</span></div>
   </div>
 
   <div class="card">
@@ -1148,8 +1148,7 @@ function findTV(){
       <div class="offer">
         <b>Customer deal</b>
         <div class="saving">Current Currys price verified in live feed</div>
-        ${Number(getSize(model))>=50?`<div>Free delivery on Hisense TVs 50 inches and above</div>`:""}
-        <div>50% off selected soundbars with any Hisense TV</div>
+        ${promoHtmlForModel(model)}
       </div>
       <button class="secondary" style="width:100%;margin-top:9px" type="button" data-offer-model="${model}">View offers</button>
     </div>`;
@@ -1158,9 +1157,39 @@ function findTV(){
   out.querySelectorAll("[data-offer-model]").forEach(btn=>btn.onclick=()=>viewOffers(btn.dataset.offerModel));
 }
 
-// Current Perks promo barcodes from the supplied Currys barcode sheet.
-// These are used directly by "Find a TV's deal".
-function promoForModel(model){ return null; }
+// Active Currys offers transcribed from the supplied 15-page deal sheet.
+// Date-limited offers are shown only while their validity window is active.
+const ACTIVE_PROMOS = [
+ {models:["65E7STUK PRO","75E7STUK PRO","85E7STUK PRO"],title:"20% off marked price",code:"200044677273498",from:"2026-12-02",to:"2026-12-22"},
+ {models:["75UR9STUK","85UR9STUK"],title:"5% off marked price",code:"200052350387816",from:"2026-12-02",to:"2026-12-22"},
+ {models:["100U8QTUK","100E7STUK PRO","100U7STUK","100U7STUK PRO","100UR8STUK","100UXQTUK","116UXQTUK","110UXNQTUK"],title:"Free delivery and installation to wall (worth £135)",code:"200054971010744",from:"2026-12-02",to:"2027-04-30"},
+ {models:["43A6STUK"],title:"£10 off marked price",code:"200033460858003",from:"2026-12-02",to:"2026-12-22"},
+ {models:["65UR9STUK"],title:"10% off marked price",code:"200053353229237",from:"2026-12-02",to:"2026-12-22"},
+ {models:["L9QTUK","100UR8STUK"],title:"Perks customers: £500 off",code:"TVPERKS500 · 200055340410648",from:"2026-12-01",to:"2026-12-22"},
+ {models:["75UR8STUK"],title:"Perks customers: £150 off",code:"TVPERKS150 · 200055340033531",from:"2026-12-01",to:"2026-12-22"},
+ {models:["100U7STUK PRO"],title:"Perks customers: £250 off",code:"TVPERKS250 · 200055356252264",from:"2026-12-01",to:"2026-12-22"},
+ {models:["PT1TUK"],title:"Perks customers: £300 off",code:"TVPERKS300 · 200055339835979",from:"2026-12-01",to:"2026-12-22"},
+ {models:["M2TUK PRO","55UR8STUK","65UR8STUK","75U7STUK","85U7STUK","100E7STUK PRO"],title:"Perks customers: £100 off",code:"TVPERKS100 · 200055340194705",from:"2026-12-01",to:"2026-12-22"},
+ {models:["100UXQTUK"],title:"Perks customers: £1,000 off",code:"TVPERKS1000 · 200055389031305",from:"2026-12-01",to:"2026-12-22"},
+ {models:["C3TUK ULTRA","C3TUK PRO","C2TUK-ULTRA","PX3TUK","PX4TUK PRO"],title:"Perks customers: £200 off",code:"TVPERKS200 · 200055339835979",from:"2026-12-01",to:"2026-12-22"},
+ {models:["P1TUK","55U7STUK","65U7STUK"],title:"Perks customers: £50 off",code:"TVPERKS50 · 200055340383761",from:"2026-12-01",to:"2026-12-22"},
+ {models:["116UXQTUK"],title:"Perks customers: £2,000 off",code:"TVPERKS2000 · 200055380177884",from:"2026-12-01",to:"2026-12-22"},
+ {models:["75Q7STUK","85Q7STUK","75E7STUK PRO","85E7STUK PRO","75U7STUK","85U7STUK","75U7STUK PRO","85U7STUK PRO","75UR8STUK","85UR8STUK","75UR9STUK","85UR9STUK"],title:"Free delivery",code:"TVFD · 200055060031134",from:"2026-12-02",to:"2027-04-30"},
+];
+function promoForModel(model){
+ const n=norm(model);
+ const todayKey=today();
+ const matches=ACTIVE_PROMOS.filter(p=>p.models.some(m=>norm(m)===n) && todayKey>=p.from && todayKey<=p.to);
+ if(/^\d*(?:UR9)STUK$/i.test(String(model).replace(/\s/g,"")) || /UR9STUK/i.test(String(model))){
+   matches.unshift({title:"FREE Nintendo Switch 2 with every UR9 TV",code:"In-store promotion",from:"",to:""});
+ }
+ return matches;
+}
+function promoHtmlForModel(model){
+ const promos=promoForModel(model);
+ if(!promos.length)return '<div class="muted">No active model-specific deal listed.</div>';
+ return promos.map(p=>`<div style="margin-top:7px"><b>${p.title}</b>${p.from&&p.to?`<div class="muted" style="font-size:12px">Valid ${new Date(p.from+"T12:00:00").toLocaleDateString("en-GB")} – ${new Date(p.to+"T12:00:00").toLocaleDateString("en-GB")}</div>`:""}<div class="muted" style="font-size:12px">Barcode / code: ${p.code}</div></div>`).join("");
+}
 
 
 function renderOffer(){
@@ -1179,7 +1208,7 @@ function renderOffer(){
  if(matches.length===1 || matches.some(x=>norm(x[0])===q)){
    const exact=matches.find(x=>norm(x[0])===q)||matches[0];
    const m=exact[0],p=currentCurrysPrice(m),size=Number((String(m).match(/^(\d+)/)||[])[1]||0);
-   box.innerHTML=`<div class="offer"><b>${m}</b><div>Currys price: ${p==null?"Not currently verified":money(p)}</div>${size>=50?`<div>Free delivery on Hisense TVs 50 inches and above</div>`:""}<div style="margin-top:9px;color:#f1d79e;font-weight:800">50% off selected soundbars with any Hisense TV</div></div>`;
+   box.innerHTML=`<div class="offer"><b>${m}</b><div>Currys price: ${p==null?"Not currently verified":money(p)}</div>${promoHtmlForModel(m)}</div>`;
    return;
  }
  box.innerHTML=`<div class="muted" style="margin:8px 0">TV models matching “${input.value.trim()}”</div>`+
